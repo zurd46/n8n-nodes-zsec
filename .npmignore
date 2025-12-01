@@ -1,0 +1,36 @@
+# Source files (only publish dist)
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Development files
+.git/
+.github/
+.gitignore
+.vscode/
+.idea/
+
+# Test files
+test/
+tests/
+__tests__/
+*.test.ts
+*.spec.ts
+coverage/
+.nyc_output/
+
+# Environment and secrets - NEVER PUBLISH THESE!
+.env
+.env.*
+*.env
+credentials.json
+secrets.json
+*.pem
+*.key
+*.crt
+
+# Misc
+*.log
+*.md
+!README.md

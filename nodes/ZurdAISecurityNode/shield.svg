@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Shield background -->
+  <path d="M32 4 L56 12 L56 28 C56 44 44 54 32 60 C20 54 8 44 8 28 L8 12 Z" fill="#1a1a2e"/>
+
+  <!-- Shield border gradient effect -->
+  <path d="M32 4 L56 12 L56 28 C56 44 44 54 32 60 C20 54 8 44 8 28 L8 12 Z" fill="none" stroke="#00b4d8" stroke-width="2"/>
+
+  <!-- Inner shield highlight -->
+  <path d="M32 8 L52 15 L52 28 C52 42 42 50 32 56 C22 50 12 42 12 28 L12 15 Z" fill="#0077b6" opacity="0.3"/>
+
+  <!-- Z Letter -->
+  <path d="M20 18 L44 18 L44 24 L30 42 L44 42 L44 48 L20 48 L20 42 L34 24 L20 24 Z" fill="#ff6b35"/>
+
+  <!-- Security dots -->
+  <circle cx="14" cy="16" r="2.5" fill="#00d4aa"/>
+  <circle cx="50" cy="16" r="2.5" fill="#00d4aa"/>
+  <circle cx="32" cy="54" r="2.5" fill="#ff6b35"/>
+</svg>
